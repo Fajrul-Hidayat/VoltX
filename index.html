@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="VoltX — The fastest EV charging network on the planet. Charge in minutes, drive for hours. Join the electric revolution." />
+  <meta name="keywords" content="EV charging, electric vehicle, fast charging, clean energy, VoltX" />
+  <meta name="author" content="VoltX Energy" />
+  <meta property="og:title" content="VoltX — Charge Fast. Drive Far. Go Electric." />
+  <meta property="og:description" content="The world's fastest EV charging network. 800+ stations. 20-minute full charge. Join the electric revolution today." />
+  <meta property="og:image" content="assets/images/hero.png" />
+  <title>VoltX — Charge Fast. Drive Far. Go Electric.</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='4' fill='%23F5C518'/><text x='50%25' y='50%25' font-size='20' text-anchor='middle' dominant-baseline='central'>⚡</text></svg>" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header" id="site-header" role="banner">
+    <nav class="nav container" aria-label="Main navigation">
+      <a href="#" class="nav__logo" aria-label="VoltX home">
+        <div class="logo-bolt" aria-hidden="true">⚡</div>
+        <span class="nav__logo-text">VOLT<span class="logo-x">X</span></span>
+      </a>
+
+      <ul class="nav__links" id="nav-links" role="list">
+        <li><a href="#overview" class="nav__link">How It Works</a></li>
+        <li><a href="#features" class="nav__link">Features</a></li>
+        <li><a href="#testimonials" class="nav__link">Reviews</a></li>
+        <li><a href="#pricing" class="nav__link">Plans</a></li>
+      </ul>
+
+      <div class="nav__actions">
+        <a href="#cta" class="btn btn--outline btn--sm">Sign In</a>
+        <a href="#cta" class="btn btn--primary btn--sm">Join Now</a>
+        <button class="nav__hamburger" id="hamburger-btn" aria-label="Toggle mobile menu" aria-expanded="false" aria-controls="nav-links">
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero" id="hero" aria-labelledby="hero-heading">
+      <div class="hero__bg" aria-hidden="true">
+        <div class="grid-scan"></div>
+        <div class="energy-line el--1"></div>
+        <div class="energy-line el--2"></div>
+        <div class="energy-line el--3"></div>
+        <div class="volt-orb volt-orb--1"></div>
+        <div class="volt-orb volt-orb--2"></div>
+      </div>
+
+      <div class="container hero__inner">
+        <div class="hero__content reveal">
+          <div class="badge">
+            <span class="badge__pulse" aria-hidden="true"></span>
+            <span>800+ stations live across 42 states</span>
+          </div>
+          <h1 class="hero__headline" id="hero-heading">
+            <span class="headline-line">CHARGE FAST.</span>
+            <span class="headline-line highlight-line">DRIVE FAR.</span>
+            <span class="headline-line">GO ELECTRIC.</span>
+          </h1>
+          <p class="hero__subheadline">
+            VoltX is the world's fastest EV charging network — 350 kW ultra-rapid chargers that take you from 0 to 80% in under 20 minutes. No waiting. No compromises.
+          </p>
+
+          <div class="hero__actions">
+            <a href="#cta" class="btn btn--primary btn--lg">Find a Station</a>
+            <a href="#overview" class="btn btn--ghost btn--lg">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8"/></svg>
+              Watch How It Works
+            </a>
+          </div>
+
+          <div class="hero__stats">
+            <div class="hero-stat">
+              <span class="hero-stat__num">20</span>
+              <span class="hero-stat__unit">min</span>
+              <p class="hero-stat__lbl">Full charge</p>
+            </div>
+            <div class="hero-stat-divider" aria-hidden="true"></div>
+            <div class="hero-stat">
+              <span class="hero-stat__num">350</span>
+              <span class="hero-stat__unit">kW</span>
+              <p class="hero-stat__lbl">Peak power</p>
+            </div>
+            <div class="hero-stat-divider" aria-hidden="true"></div>
+            <div class="hero-stat">
+              <span class="hero-stat__num">99</span>
+              <span class="hero-stat__unit">%</span>
+              <p class="hero-stat__lbl">Uptime SLA</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__visual reveal reveal--right">
+          <div class="hero__mockup-wrap">
+            <!-- Animated charge rings -->
+            <div class="charge-ring cr--1" aria-hidden="true"></div>
+            <div class="charge-ring cr--2" aria-hidden="true"></div>
+            <div class="charge-ring cr--3" aria-hidden="true"></div>
+
+            <img src="assets/images/hero.png"
+                 alt="VoltX ultra-rapid EV charging dashboard showing live charge status and station map"
+                 class="hero__mockup-img"
+                 width="580" height="440"
+                 loading="eager" />
+
+            <!-- Live charge indicator -->
+            <div class="charge-widget" aria-hidden="true">
+              <div class="charge-widget__label">Charging Now</div>
+              <div class="charge-bar-wrap">
+                <div class="charge-bar" id="charge-bar"></div>
+              </div>
+              <div class="charge-widget__info">
+                <span class="charge-pct" id="charge-pct">72%</span>
+                <span class="charge-time">~8 min left</span>
+              </div>
+            </div>
+
+            <!-- Energy bolt decoration -->
+            <div class="bolt-badge" aria-hidden="true">
+              <span>⚡</span>
+              <span class="bolt-badge__text">ULTRA-FAST</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Brand strip -->
+      <div class="hero__brands container reveal">
+        <p class="brands-label">Works with every major EV brand</p>
+        <div class="brands-strip">
+          <span class="brand-item">Tesla</span>
+          <span class="brand-item">Rivian</span>
+          <span class="brand-item">GM EV</span>
+          <span class="brand-item">BMW iX</span>
+          <span class="brand-item">Hyundai IONIQ</span>
+          <span class="brand-item">Ford F-150 Lightning</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- OVERVIEW -->
+    <section class="overview section" id="overview" aria-labelledby="overview-heading">
+      <div class="container overview__inner">
+
+        <div class="overview__visual reveal reveal--left">
+          <div class="overview__img-frame">
+            <img src="assets/images/overview.png"
+                 alt="Futuristic VoltX electric vehicle with glowing energy streams at a charging station"
+                 class="overview__img"
+                 width="540" height="460"
+                 loading="lazy" />
+            <div class="ov-glow" aria-hidden="true"></div>
+          </div>
+        </div>
+
+        <div class="overview__content reveal reveal--right">
+          <span class="section-label">How VoltX Works</span>
+          <h2 class="section-title" id="overview-heading">Three steps.<br/>Zero stress.</h2>
+          <div class="steps-list">
+            <div class="step-item">
+              <div class="step-num" aria-hidden="true">01</div>
+              <div>
+                <h3 class="step-title">Find a station</h3>
+                <p class="step-body">Open the VoltX app, see real-time availability at all 800+ stations, and reserve your spot before you arrive.</p>
+              </div>
+            </div>
+            <div class="step-item">
+              <div class="step-num" aria-hidden="true">02</div>
+              <div>
+                <h3 class="step-title">Plug in &amp; charge</h3>
+                <p class="step-body">Tap your VoltX card or app to unlock. Our 350 kW chargers push full power from the moment you connect.</p>
+              </div>
+            </div>
+            <div class="step-item">
+              <div class="step-num" aria-hidden="true">03</div>
+              <div>
+                <h3 class="step-title">Pay &amp; drive</h3>
+                <p class="step-body">Auto-billed to your account. No fumbling for cards. Get a receipt, unplug, and go — in under 20 minutes.</p>
+              </div>
+            </div>
+          </div>
+          <a href="#cta" class="btn btn--primary btn--md">Get Started</a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section class="features section" id="features" aria-labelledby="features-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">Why VoltX</span>
+          <h2 class="section-title" id="features-heading">BUILT FOR<br/><span class="text-yellow">SPEED.</span></h2>
+          <p class="section-body centered">Every detail engineered to get you back on the road faster than any other network.</p>
+        </div>
+
+        <div class="features__grid">
+
+          <article class="feature-card reveal" style="--accent:#F5C518;">
+            <div class="feature-card__num" aria-hidden="true">01</div>
+            <h3 class="feature-card__title">350 kW Ultra-Rapid</h3>
+            <p class="feature-card__body">Our stations push 2× the power of the industry average. 0→80% in 20 minutes flat. No throttling mid-session.</p>
+          </article>
+
+          <article class="feature-card reveal" style="--accent:#FF6B35;">
+            <div class="feature-card__num" aria-hidden="true">02</div>
+            <h3 class="feature-card__title">Real-Time Availability</h3>
+            <p class="feature-card__body">Live station status in the VoltX app. Reserve a stall up to 1 hour before you arrive and skip the wait.</p>
+          </article>
+
+          <article class="feature-card reveal" style="--accent:#00E5FF;">
+            <div class="feature-card__num" aria-hidden="true">03</div>
+            <h3 class="feature-card__title">100% Renewable Energy</h3>
+            <p class="feature-card__body">Every kilowatt we deliver is matched by renewable energy credits. Drive without guilt — or carbon.</p>
+          </article>
+
+          <article class="feature-card reveal" style="--accent:#F5C518;">
+            <div class="feature-card__num" aria-hidden="true">04</div>
+            <h3 class="feature-card__title">Universal Compatibility</h3>
+            <p class="feature-card__body">CCS, CHAdeMO, NACS — we support every plug standard. If it's electric, we charge it. Period.</p>
+          </article>
+
+          <article class="feature-card reveal" style="--accent:#FF6B35;">
+            <div class="feature-card__num" aria-hidden="true">05</div>
+            <h3 class="feature-card__title">Smart Route Planning</h3>
+            <p class="feature-card__body">Our AI plans multi-stop EV routes around your range, station availability, and drive time — live, turn by turn.</p>
+          </article>
+
+          <article class="feature-card reveal" style="--accent:#00E5FF;">
+            <div class="feature-card__num" aria-hidden="true">06</div>
+            <h3 class="feature-card__title">24/7 Station Support</h3>
+            <p class="feature-card__body">In-person attendants at premium hubs. Remote assistance available at all stations within 90 seconds. Always.</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- STATS -->
+    <section class="stats-band section" aria-label="VoltX statistics">
+      <div class="container stats-band__inner">
+        <div class="stat-item reveal">
+          <span class="stat-num" data-target="800">0</span>
+          <span class="stat-sfx">+</span>
+          <p class="stat-lbl">Charging stations</p>
+        </div>
+        <div class="stat-div" aria-hidden="true"></div>
+        <div class="stat-item reveal">
+          <span class="stat-num" data-target="350">0</span>
+          <span class="stat-sfx">kW</span>
+          <p class="stat-lbl">Peak charge power</p>
+        </div>
+        <div class="stat-div" aria-hidden="true"></div>
+        <div class="stat-item reveal">
+          <span class="stat-num" data-target="20">0</span>
+          <span class="stat-sfx">min</span>
+          <p class="stat-lbl">0→80% charge time</p>
+        </div>
+        <div class="stat-div" aria-hidden="true"></div>
+        <div class="stat-item reveal">
+          <span class="stat-num" data-target="2400000">0</span>
+          <span class="stat-sfx">+</span>
+          <p class="stat-lbl">Sessions completed</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="testimonials section" id="testimonials" aria-labelledby="testimonials-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">Driver Reviews</span>
+          <h2 class="section-title" id="testimonials-heading">WHAT DRIVERS<br/><span class="text-yellow">ARE SAYING.</span></h2>
+        </div>
+
+        <div class="testimonials__slider" id="testimonials-slider" role="region" aria-label="Driver reviews">
+          <div class="testimonials__track" id="testimonials-track">
+
+            <article class="testimonial-card">
+              <div class="t-top">
+                <span class="t-stars" aria-label="5 stars">★★★★★</span>
+                <span class="t-tag">Long-haul driver</span>
+              </div>
+              <blockquote class="t-quote">"I drove LA to Vegas and back without range anxiety for the first time ever. VoltX stations were everywhere and every single one worked perfectly. Took 20 minutes each stop."</blockquote>
+              <footer class="t-author">
+                <div class="t-avatar t-avatar--1" aria-hidden="true"></div>
+                <div>
+                  <p class="t-name">Jake Morrison</p>
+                  <p class="t-role">Tesla Model Y owner, Los Angeles</p>
+                </div>
+              </footer>
+            </article>
+
+            <article class="testimonial-card">
+              <div class="t-top">
+                <span class="t-stars" aria-label="5 stars">★★★★★</span>
+                <span class="t-tag">Fleet manager</span>
+              </div>
+              <blockquote class="t-quote">"We converted our 40-truck fleet to EVs and chose VoltX for charging. Uptime is unreal. In 8 months we haven't had a single failed session at any station."</blockquote>
+              <footer class="t-author">
+                <div class="t-avatar t-avatar--2" aria-hidden="true"></div>
+                <div>
+                  <p class="t-name">Danielle Park</p>
+                  <p class="t-role">Fleet Director, QuickShip Logistics</p>
+                </div>
+              </footer>
+            </article>
+
+            <article class="testimonial-card">
+              <div class="t-top">
+                <span class="t-stars" aria-label="5 stars">★★★★★</span>
+                <span class="t-tag">New EV convert</span>
+              </div>
+              <blockquote class="t-quote">"I was on the fence about going electric because of charging. VoltX killed every objection I had. The app is slick, the chargers are fast, and the price is fair."</blockquote>
+              <footer class="t-author">
+                <div class="t-avatar t-avatar--3" aria-hidden="true"></div>
+                <div>
+                  <p class="t-name">Ray Hoffman</p>
+                  <p class="t-role">Rivian R1T owner, Denver</p>
+                </div>
+              </footer>
+            </article>
+
+            <article class="testimonial-card">
+              <div class="t-top">
+                <span class="t-stars" aria-label="5 stars">★★★★★</span>
+                <span class="t-tag">Road tripper</span>
+              </div>
+              <blockquote class="t-quote">"The route planning feature is next level — it mapped our 2,000-mile trip with charging stops perfectly timed to where we wanted to eat anyway. Felt like magic."</blockquote>
+              <footer class="t-author">
+                <div class="t-avatar t-avatar--4" aria-hidden="true"></div>
+                <div>
+                  <p class="t-name">Priya &amp; Sam Gupta</p>
+                  <p class="t-role">IONIQ 6 owners, Chicago</p>
+                </div>
+              </footer>
+            </article>
+
+          </div>
+
+          <div class="testimonials__controls">
+            <button class="slider-btn" id="slider-prev" aria-label="Previous review">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+            </button>
+            <div class="slider-dots" id="slider-dots" role="tablist"></div>
+            <button class="slider-btn" id="slider-next" aria-label="Next review">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICING -->
+    <section class="pricing section" id="pricing" aria-labelledby="pricing-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">Membership Plans</span>
+          <h2 class="section-title" id="pricing-heading">PICK YOUR<br/><span class="text-yellow">POWER PLAN.</span></h2>
+          <p class="section-body centered">Pay-as-you-go or unlock massive savings with a VoltX membership.</p>
+          <div class="pricing-toggle" role="group" aria-label="Billing period">
+            <button class="toggle-btn toggle-btn--active" id="billing-monthly" aria-pressed="true">Monthly</button>
+            <button class="toggle-btn" id="billing-annual" aria-pressed="false">Annual <span class="save-badge">Save 25%</span></button>
+          </div>
+        </div>
+
+        <div class="pricing__grid">
+
+          <article class="pricing-card reveal" aria-label="Pay As You Go plan">
+            <p class="pricing-card__tier">Pay As You Go</p>
+            <div class="pricing-card__price">
+              <span class="price-amount" data-monthly="0" data-annual="0">$0</span>
+              <span class="price-period">membership</span>
+            </div>
+            <p class="pricing-card__desc">No commitments. Just plug in and pay per kWh.</p>
+            <ul class="pricing-card__features">
+              <li>$0.44/kWh rate</li>
+              <li>App access &amp; station finder</li>
+              <li>Session receipts</li>
+              <li>Basic route planning</li>
+            </ul>
+            <a href="#cta" class="btn btn--outline btn--full">Start Driving</a>
+          </article>
+
+          <article class="pricing-card pricing-card--featured reveal" aria-label="Volt+ plan, most popular">
+            <div class="pricing-card__badge">⚡ Best Value</div>
+            <p class="pricing-card__tier">Volt+</p>
+            <div class="pricing-card__price">
+              <span class="price-amount" data-monthly="19" data-annual="14">$19</span>
+              <span class="price-period">/month</span>
+            </div>
+            <p class="pricing-card__desc">For regular EV drivers who want the best rate.</p>
+            <ul class="pricing-card__features">
+              <li>$0.28/kWh rate (36% off)</li>
+              <li>Free session reservation</li>
+              <li>Priority peak-hour access</li>
+              <li>Advanced route planning</li>
+              <li>Monthly charging report</li>
+              <li>1 guest pass/month</li>
+            </ul>
+            <a href="#cta" class="btn btn--primary btn--full">Get Volt+</a>
+          </article>
+
+          <article class="pricing-card reveal" aria-label="Fleet plan">
+            <p class="pricing-card__tier">Fleet</p>
+            <div class="pricing-card__price">
+              <span class="price-amount" data-monthly="149" data-annual="112">$149</span>
+              <span class="price-period">/month</span>
+            </div>
+            <p class="pricing-card__desc">Custom pricing for commercial fleets of any size.</p>
+            <ul class="pricing-card__features">
+              <li>$0.22/kWh rate</li>
+              <li>Up to 25 vehicles</li>
+              <li>Fleet dashboard &amp; analytics</li>
+              <li>Dedicated account manager</li>
+              <li>Bulk reservation system</li>
+              <li>Priority 24/7 support</li>
+            </ul>
+            <a href="#cta" class="btn btn--outline btn--full">Contact Fleet Sales</a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section section" id="cta" aria-labelledby="cta-heading">
+      <div class="container">
+        <div class="cta-card reveal">
+          <div class="cta-card__bg" aria-hidden="true">
+            <div class="cta-bolt cta-bolt--1">⚡</div>
+            <div class="cta-bolt cta-bolt--2">⚡</div>
+            <div class="cta-volt-orb cta-volt-orb--1"></div>
+            <div class="cta-volt-orb cta-volt-orb--2"></div>
+          </div>
+          <div class="cta-card__content">
+            <span class="section-label">Join the Revolution</span>
+            <h2 class="cta-card__headline" id="cta-heading">THE FUTURE IS<br/><span class="text-yellow">ELECTRIC.</span></h2>
+            <p class="cta-card__body">Sign up in 60 seconds. Find your nearest VoltX station. And start charging smarter today.</p>
+            <form class="cta-form" id="cta-form" novalidate>
+              <div class="cta-form__group">
+                <label for="cta-email" class="visually-hidden">Email address</label>
+                <input type="email" id="cta-email" name="email" class="cta-form__input" placeholder="Enter your email" autocomplete="email" required aria-required="true" aria-describedby="cta-form-msg" />
+                <button type="submit" class="btn btn--primary" id="cta-submit-btn">Join VoltX ⚡</button>
+              </div>
+              <p id="cta-form-msg" class="cta-form__msg" role="alert" aria-live="polite"></p>
+            </form>
+            <p class="cta-footnote">Free to join · No credit card required · Instant station access</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container site-footer__inner">
+      <div class="footer-brand">
+        <a href="#" class="nav__logo" aria-label="VoltX home">
+          <div class="logo-bolt" aria-hidden="true">⚡</div>
+          <span class="nav__logo-text">VOLT<span class="logo-x">X</span></span>
+        </a>
+        <p class="footer-brand__tagline">Powering the electric future.</p>
+        <div class="footer-social" aria-label="Social links">
+          <a href="#" class="social-link" aria-label="Twitter">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+          <a href="#" class="social-link" aria-label="LinkedIn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+          </a>
+          <a href="#" class="social-link" aria-label="Instagram">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <div class="footer-nav__col">
+          <h3 class="footer-nav__heading">Network</h3>
+          <ul>
+            <li><a href="#" class="footer-link">Find Stations</a></li>
+            <li><a href="#features" class="footer-link">Features</a></li>
+            <li><a href="#pricing" class="footer-link">Plans</a></li>
+            <li><a href="#" class="footer-link">Fleet Solutions</a></li>
+          </ul>
+        </div>
+        <div class="footer-nav__col">
+          <h3 class="footer-nav__heading">Drivers</h3>
+          <ul>
+            <li><a href="#" class="footer-link">Download App</a></li>
+            <li><a href="#" class="footer-link">Route Planner</a></li>
+            <li><a href="#" class="footer-link">Help Center</a></li>
+            <li><a href="#" class="footer-link">Referrals</a></li>
+          </ul>
+        </div>
+        <div class="footer-nav__col">
+          <h3 class="footer-nav__heading">Company</h3>
+          <ul>
+            <li><a href="#" class="footer-link">About VoltX</a></li>
+            <li><a href="#" class="footer-link">Sustainability</a></li>
+            <li><a href="#" class="footer-link">Careers</a></li>
+            <li><a href="#" class="footer-link">Press</a></li>
+          </ul>
+        </div>
+        <div class="footer-nav__col">
+          <h3 class="footer-nav__heading">Legal</h3>
+          <ul>
+            <li><a href="#" class="footer-link">Privacy</a></li>
+            <li><a href="#" class="footer-link">Terms</a></li>
+            <li><a href="#" class="footer-link">Accessibility</a></li>
+            <li><a href="#" class="footer-link">Cookies</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom__inner">
+        <p class="footer-copyright">© 2026 VoltX Energy Corp. All rights reserved.</p>
+        <p class="footer-tagline">Made with ⚡ for EV drivers everywhere.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js" defer></script>
+</body>
+</html>
